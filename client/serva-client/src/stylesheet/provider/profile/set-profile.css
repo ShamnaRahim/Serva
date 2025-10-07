@@ -1,0 +1,9 @@
+
+.setProfileLabel{
+    text-align: left;
+    font-size: 1.0rem;
+    font-weight: normal;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}

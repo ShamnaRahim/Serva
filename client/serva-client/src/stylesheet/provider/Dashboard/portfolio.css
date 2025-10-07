@@ -1,0 +1,61 @@
+.portfolio-section{
+  background-color: rgb(233, 240, 247);
+  
+}
+.portfolio-heading{
+  font-size: 50px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-align: center;
+  padding-top: 5px;
+  font-weight: bold;
+}
+.portfolio-card{
+    width: 280px;
+    height: 380px;
+    background-color: rgb(218, 239, 233);
+    margin: auto;
+    border-radius: 10px;
+    
+}
+.portfolio-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  padding: 5px;
+  
+}
+.portfolio-addform{
+  width: 500px;
+  height: 550px;
+  background-color: rgb(218, 239, 233);
+  align-items: center;
+  margin: auto;
+  border-radius: 5px;
+}
+.portfolio-addform label{
+  font-size:18px;
+  padding-top: 30px;
+  padding-left: 50px;
+  
+}
+.portfolio-addform input {
+  width: 27rem;
+  margin-left: 30px;
+}
+.portfolio-addform Button{
+  width: 90px;
+  height: 40px;
+  margin: auto;
+  margin-left: 200px;
+  
+}
+.portfolio-empty{
+  width: 900px;
+  height: 200px;
+  align-items: center;
+  color: black;
+  background-color: rgb(220, 238, 238);
+  padding: 40px;
+  margin-left: 12rem;
+  border-radius: 4px;
+}

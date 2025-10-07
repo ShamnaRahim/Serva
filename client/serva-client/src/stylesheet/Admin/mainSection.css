@@ -1,0 +1,7 @@
+.main-section {
+  background-color: #ffffff;
+  width: 100%;
+  min-height: 100vh;
+  padding: 0;   /* add this */
+  margin: 0;    /* add this */
+}

@@ -1,0 +1,9 @@
+.shortcutButton {
+height: auto;
+width: auto;
+background-color: rgba(248, 244, 244, 0.898);   
+border-radius: 5px; 
+text-decoration: none;
+padding-left: 6px;
+color: black;
+}

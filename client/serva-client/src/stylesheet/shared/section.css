@@ -1,0 +1,6 @@
+.section-style{
+   height: 100vh;
+  margin: 0;              /* remove default browser spacing */
+  padding: 0;
+  background-color: #f9f9f9;
+}
